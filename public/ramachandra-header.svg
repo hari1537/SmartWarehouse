@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 250" role="img" aria-label="Ramachandra College of Engineering Header">
+  <defs>
+    <style>
+      .rama-title { font: 900 108px/1 "Arial Black", "Segoe UI Black", Impact, sans-serif; letter-spacing: 4px; fill: #d48318; }
+      .college-text { font: 500 50px/1.1 "Arial Narrow", "Segoe UI", Tahoma, sans-serif; letter-spacing: 12px; fill: #ecfbff; }
+      .auto-text { font: 700 67px/1 "Times New Roman", Georgia, serif; letter-spacing: 22px; fill: #c22b3a; }
+      .right-copy { font: 700 49px/1.2 "Segoe UI", Arial, sans-serif; fill: #a67f39; }
+      .right-strong { font-weight: 900; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1496" height="246" fill="#f7f7f7" stroke="#d78b1f" stroke-width="4" />
+
+  <!-- Logo -->
+  <g transform="translate(20,18) scale(0.95)">
+    <path fill="#3d4045" d="M38 40c0-13 10-23 23-23h86v27H66c-5 0-8 3-8 8v136c0 5 3 8 8 8h81v27H61c-13 0-23-10-23-23V40z"/>
+    <path fill="#d8831f" d="M92 17h74c39 0 67 29 67 66 0 30-17 52-44 61l34 37-19 18-42-46v70h-28V44H92V17zm74 27h-32v72h32c23 0 39-15 39-36s-16-36-39-36z"/>
+    <g transform="translate(120 122)">
+      <circle r="28" fill="#1f4a88"/>
+      <circle r="22" fill="#2ca8dd"/>
+      <circle r="11" fill="#d8831f"/>
+      <g fill="#2ca8dd">
+        <rect x="-3" y="-38" width="6" height="8" rx="1"/>
+        <rect x="-3" y="30" width="6" height="8" rx="1"/>
+        <rect x="30" y="-3" width="8" height="6" rx="1"/>
+        <rect x="-38" y="-3" width="8" height="6" rx="1"/>
+        <rect x="22.5" y="-27.5" width="7" height="7" rx="1" transform="rotate(45)"/>
+        <rect x="22.5" y="-27.5" width="7" height="7" rx="1" transform="rotate(135)"/>
+        <rect x="22.5" y="-27.5" width="7" height="7" rx="1" transform="rotate(225)"/>
+        <rect x="22.5" y="-27.5" width="7" height="7" rx="1" transform="rotate(315)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Left text block -->
+  <text x="158" y="92" class="rama-title">RAMACHANDRA</text>
+  <rect x="152" y="104" width="855" height="44" fill="#1486b9" />
+  <text x="166" y="138" class="college-text">COLLEGE OF ENGINEERING</text>
+  <text x="448" y="220" class="auto-text">AUTONOMOUS</text>
+
+  <!-- Right accreditation block -->
+  <g transform="translate(1095,44)">
+    <text x="0" y="0" class="right-copy">Approved by <tspan class="right-strong">AICTE</tspan>, New Delhi</text>
+    <text x="0" y="41" class="right-copy">Permanently Affiliated to <tspan class="right-strong">JNTUK</tspan></text>
+    <text x="0" y="82" class="right-copy">Recognized by <tspan class="right-strong">UGC 2(f) &amp; 12(B)</tspan></text>
+    <text x="207" y="123" class="right-copy">Accreditations</text>
+    <text x="230" y="164" class="right-copy"><tspan class="right-strong">NAAC A+</tspan></text>
+    <text x="0" y="205" class="right-copy"><tspan class="right-strong">NBA</tspan> (EEE, Civil, ME, ECE &amp; CSE)</text>
+    <text x="65" y="246" class="right-copy">ISO 9001 : 2015 Certified</text>
+  </g>
+</svg>

@@ -1,0 +1,185 @@
+.auth-shell {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(251, 191, 36, 0.2), transparent 34%),
+    radial-gradient(circle at 86% 84%, rgba(245, 158, 11, 0.17), transparent 34%),
+    #080604;
+}
+
+.auth-card {
+  width: min(980px, 100%);
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  border-radius: 16px;
+  background: rgba(15, 10, 6, 0.88);
+  box-shadow: 0 18px 52px rgba(0, 0, 0, 0.45);
+  padding: 18px;
+}
+
+.college-banner-img {
+  width: min(700px, 100%);
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+  margin: 0 auto 14px;
+  background: transparent;
+  border: none;
+  image-rendering: auto;
+}
+
+@keyframes yellowPulse {
+  0%,
+  100% {
+    text-shadow: 0 0 8px rgba(251, 191, 36, 0.35);
+    color: #facc15;
+    opacity: 0.9;
+  }
+  50% {
+    text-shadow: 0 0 16px rgba(250, 204, 21, 0.8);
+    color: #fde047;
+    opacity: 1;
+  }
+}
+
+.brand-subtitle {
+  margin: 0 0 14px;
+  font-size: clamp(12px, 2.4vw, 20px);
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #facc15;
+  animation: yellowPulse 1.8s ease-in-out infinite;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.auth-label {
+  color: #f59e0b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.auth-input {
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  border-radius: 10px;
+  background: rgba(8, 6, 4, 0.82);
+  color: #fff4d6;
+  font-size: 15px;
+  padding: 10px 12px;
+  outline: none;
+}
+
+.auth-input:focus {
+  border-color: rgba(250, 204, 21, 0.7);
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.14);
+}
+
+.auth-button {
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #f59e0b, #ea580c);
+  color: #fff9eb;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 11px 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.auth-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+}
+
+.auth-error {
+  margin: 2px 0 0;
+  color: #fb7185;
+  font-size: 13px;
+}
+
+.auth-hint {
+  margin: 14px 0 0;
+  color: #c6a46a;
+  font-size: 12px;
+  text-align: center;
+}
+
+@keyframes creditSweep {
+  0% {
+    background-position: -200% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@keyframes creditPulse {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+    filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.32));
+  }
+  50% {
+    transform: translateX(-50%) translateY(-1px);
+    filter: drop-shadow(0 0 14px rgba(251, 191, 36, 0.56));
+  }
+}
+
+.login-footer-credit {
+  position: fixed;
+  left: 50%;
+  bottom: 12px;
+  z-index: 20;
+  font-family: "Orbitron", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: clamp(13px, 1.9vw, 18px);
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #f59e0b 10%, #fff4cf 45%, #facc15 70%, #f59e0b 95%);
+  background-size: 220% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  white-space: nowrap;
+  animation: creditSweep 4.5s linear infinite, creditPulse 2.2s ease-in-out infinite;
+}
+
+@media (max-width: 640px) {
+  .auth-card {
+    padding: 14px;
+  }
+
+  .college-banner-img {
+    border-radius: 0;
+  }
+
+  .brand-subtitle {
+    margin-top: 10px;
+    letter-spacing: 1px;
+  }
+
+  .auth-form {
+    max-width: 100%;
+  }
+
+  .login-footer-credit {
+    bottom: 10px;
+    letter-spacing: 1px;
+  }
+}
